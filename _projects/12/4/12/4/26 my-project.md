@@ -11,14 +11,14 @@ featured: true
 In this project, I evaluated the thermodynamic and hardware impacts of replacing R-134a with low-GWP R-1234yf in a 6.50 kW automobile air-conditioning system operating at fixed evaporator (5 °C) and condenser (50 °C) saturation temperatures. Using R-1234yf saturated property tables, I determined all four cycle states—accounting for wet isentropic compression inside the two-phase dome—and calculated mass flow rate, compressor power, coefficient of performance (COP), and condenser heat rejection. Comparing these results against the R-134a baseline showed that while operating pressures remain nearly unchanged, R-1234yf's lower refrigerating effect requires a 33.7% higher mass flow rate, a 14.5% larger compressor displacement volume, and a wider expansion valve orifice.
 
 ## Scanned Notebook Pages
-![Notebook Page 1](/assets/images/Thermo-Portfolio-image-page-1.jpg)
+![Notebook Page 1](/assets/images/Thermo Portfolio-image-page-1.jpg)
 
-![Notebook Page 2](/assets/images/Thermo-Portfolio-image-page-2.jpg)
+![Notebook Page 2](/assets/images/Thermo Portfolio-image-page-2.jpg)
 
-![Notebook Page 3](/assets/images/Thermo-Portfolio-image-page-3.jpg)
+![Notebook Page 3](/assets/images/Thermo Portfolio-image-page-3.jpg)
 
-![Notebook Page 4](/assets/images/Thermo-Portfolio-image-page-4.jpg)
+![Notebook Page 4](/assets/images/Thermo Portfolio-image-page-4.jpg)
 
-![Notebook Page 5](/assets/images/Thermo-Portfolio-image-page-5.jpg)
+![Notebook Page 5](/assets/images/Thermo Portfolio-image-page-5.jpg)
 
-![Notebook Page 6](/assets/images/Thermo-Portfolio-image-page-6.jpg)
+![Notebook Page 6](/assets/images/Thermo Portfolio-image-page-6.jpg)
