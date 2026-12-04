@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi, I'm Grace Buckman, a current sophomore engineer at Cornell University. I enjoy hands on mechanical design and sustainable engineering solutions. Ahead of my summer internship, I'm looking to get more collaborative experiences through project teams or research groups where I can learn through real-world engineering challenges. 
