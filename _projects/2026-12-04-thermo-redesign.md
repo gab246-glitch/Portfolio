@@ -8,8 +8,8 @@ technologies:
   - Property Table Interpolation
   - System Sizing
 featured: true
-image: /assets/images/Thermo-Portfolio-image-page-1.jpg
-imagealt: Scanned engineering notebook page showing vapor-compression cycle calculations and T-s diagram for R-1234yf
+image: /assets/images/Thermo-Portfolio-image-page-6.jpg
+imagealt: Final thermodynamic summary and component sizing conclusions for the R-134a to R-1234yf automotive air-conditioning redesign
 ---
 
 In this project, I evaluated the thermodynamic and hardware impacts of replacing R-134a with low-GWP R-1234yf in a 6.50 kW automobile air-conditioning system operating at fixed evaporator (5 °C) and condenser (50 °C) saturation temperatures. Using R-1234yf saturated property tables, I determined all four cycle states—accounting for wet isentropic compression inside the two-phase dome—and calculated mass flow rate, compressor power, coefficient of performance (COP), and condenser heat rejection. Comparing these results against the R-134a baseline showed that while operating pressures remain nearly unchanged, R-1234yf's lower refrigerating effect requires a 33.7% higher mass flow rate, a 14.5% larger compressor displacement volume, and a wider expansion valve orifice.
@@ -26,4 +26,3 @@ In this project, I evaluated the thermodynamic and hardware impacts of replacing
 
 ![Notebook Page 5]({{ "/assets/images/Thermo-Portfolio-image-page-5.jpg" | relative_url }}){: style="width: 450px"}
 
-![Notebook Page 6]({{ "/assets/images/Thermo-Portfolio-image-page-6.jpg" | relative_url }}){: style="width: 450px"}
